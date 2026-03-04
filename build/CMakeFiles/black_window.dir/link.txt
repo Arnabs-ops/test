@@ -1,0 +1,3 @@
+C:\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\black_window.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\black_window.dir/objects.a @CMakeFiles\black_window.dir\objects1.rsp
+C:\msys64\mingw64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\black_window.dir/objects.a -Wl,--no-whole-archive -o black_window.exe -Wl,--out-implib,libblack_window.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\black_window.dir\linkLibs.rsp

@@ -1,0 +1,18 @@
+[ 33%] Building CXX object CMakeFiles/black_window.dir/src/main.cpp.obj
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp: In lambda function:
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp:474:56: error: 'w' was not declared in this scope
+  474 |         unsigned char *data = stbi_load(path.c_str(), &w, &h, &channels, 0);
+      |                                                        ^
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp:474:60: error: 'h' was not declared in this scope
+  474 |         unsigned char *data = stbi_load(path.c_str(), &w, &h, &channels, 0);
+      |                                                            ^
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp:474:64: error: 'channels' was not declared in this scope
+  474 |         unsigned char *data = stbi_load(path.c_str(), &w, &h, &channels, 0);
+      |                                                                ^~~~~~~~
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp:486:9: error: 'my_stbi_image_free' was not declared in this scope; did you mean 'stbi_image_free'?
+  486 |         my_stbi_image_free(data);
+      |         ^~~~~~~~~~~~~~~~~~
+      |         stbi_image_free
+mingw32-make[2]: *** [CMakeFiles\black_window.dir\build.make:79: CMakeFiles/black_window.dir/src/main.cpp.obj] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:86: CMakeFiles/black_window.dir/all] Error 2
+mingw32-make: *** [Makefile:90: all] Error 2

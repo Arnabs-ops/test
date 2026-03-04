@@ -1,0 +1,9 @@
+[ 33%] Building CXX object CMakeFiles/black_window.dir/src/main.cpp.obj
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp: In function 'int main()':
+C:\Users\Arnab Sahu\OneDrive\Desktop\bambhosa\src\main.cpp:278:18: error: 'groundY' was not declared in this scope; did you mean 'roundl'?
+  278 |         -100.0f, groundY, -100.0f,  0,1,0,  0,0,  0,0,0,
+      |                  ^~~~~~~
+      |                  roundl
+mingw32-make[2]: *** [CMakeFiles\black_window.dir\build.make:79: CMakeFiles/black_window.dir/src/main.cpp.obj] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:86: CMakeFiles/black_window.dir/all] Error 2
+mingw32-make: *** [Makefile:90: all] Error 2

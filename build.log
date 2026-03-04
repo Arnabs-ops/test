@@ -1,0 +1,9 @@
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Arnab Sahu/OneDrive/Desktop/bambhosa/build
+mingw32-make: Entering directory 'C:/Users/Arnab Sahu/OneDrive/Desktop/bambhosa/build'
+[ 33%] Building CXX object CMakeFiles/black_window.dir/src/main.cpp.obj
+[ 66%] Building CXX object CMakeFiles/black_window.dir/external/stb_image.cpp.obj
+[100%] Linking CXX executable black_window.exe
+[100%] Built target black_window
+mingw32-make: Leaving directory 'C:/Users/Arnab Sahu/OneDrive/Desktop/bambhosa/build'

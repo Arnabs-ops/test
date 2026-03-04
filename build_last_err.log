@@ -1,0 +1,6 @@
+[ 33%] Linking CXX executable black_window.exe
+C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file black_window.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make[2]: *** [CMakeFiles\black_window.dir\build.make:120: black_window.exe] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:86: CMakeFiles/black_window.dir/all] Error 2
+mingw32-make: *** [Makefile:90: all] Error 2

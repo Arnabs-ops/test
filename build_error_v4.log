@@ -1,0 +1,5 @@
+[ 33%] Linking CXX executable black_window.exe
+collect2.exe: error: ld returned 5 exit status
+mingw32-make[2]: *** [CMakeFiles\black_window.dir\build.make:120: black_window.exe] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:86: CMakeFiles/black_window.dir/all] Error 2
+mingw32-make: *** [Makefile:90: all] Error 2
